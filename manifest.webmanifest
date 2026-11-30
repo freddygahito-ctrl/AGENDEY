@@ -1,0 +1,9 @@
+{
+  "name": "Agendey",
+  "short_name": "Agendey",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f7f4ed",
+  "theme_color": "#183f35",
+  "icons": []
+}

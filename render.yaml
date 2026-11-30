@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: agendey
+    runtime: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /api/health
+    autoDeployTrigger: commit
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: KKIAPAY_PUBLIC_KEY
+        value: 680c785211c0a309e2946487ca63b1e78f927b6c
+      - key: KKIAPAY_SANDBOX
+        value: "true"
+      - key: KKIAPAY_PRIVATE_KEY
+        sync: false
+      - key: KKIAPAY_SECRET_KEY
+        sync: false
+      - key: KKIAPAY_WEBHOOK_SECRET
+        sync: false

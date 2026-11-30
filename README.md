@@ -1,5 +1,5 @@
-# Agendey V7
+# Agendey V11
 
-`npm start`, puis ouvrir `http://localhost:3000`.
+Plateforme vide au départ, avec inscription conditionnelle, visuels, reçus avec logo et confirmations automatiques côté serveur.
 
-Sur Render, conserver les variables KKIAPAY déjà configurées. Le fichier `data/db.json` est créé automatiquement.
+Variables Render pour l’envoi : `RESEND_API_KEY`, `RESEND_FROM_EMAIL`, `WHATSAPP_ACCESS_TOKEN`, `WHATSAPP_PHONE_NUMBER_ID`, `WHATSAPP_TEMPLATE_NAME`, `WHATSAPP_TEMPLATE_LANG`.

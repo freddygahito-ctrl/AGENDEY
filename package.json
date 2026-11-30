@@ -1,1 +1,1 @@
-{"name":"agendey-v7","version":"7.0.0","private":true,"type":"module","scripts":{"start":"node server.js","dev":"node server.js"},"engines":{"node":">=20"}}
+{"name":"agendey-v11","version":"11.0.0","private":true,"type":"module","scripts":{"start":"node server.js"},"engines":{"node":">=20"}}

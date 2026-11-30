@@ -9,6 +9,8 @@ services:
     envVars:
       - key: NODE_ENV
         value: production
+      - key: APP_URL
+        value: https://agendey.onrender.com
       - key: KKIAPAY_PUBLIC_KEY
         sync: false
       - key: KKIAPAY_PRIVATE_KEY
@@ -19,3 +21,15 @@ services:
         sync: false
       - key: KKIAPAY_SANDBOX
         value: "true"
+      - key: RESEND_API_KEY
+        sync: false
+      - key: RESEND_FROM_EMAIL
+        sync: false
+      - key: WHATSAPP_ACCESS_TOKEN
+        sync: false
+      - key: WHATSAPP_PHONE_NUMBER_ID
+        sync: false
+      - key: WHATSAPP_TEMPLATE_NAME
+        value: agendey_booking_confirmation
+      - key: WHATSAPP_TEMPLATE_LANG
+        value: fr

@@ -1,13 +1,1 @@
-{
-  "name": "agendey",
-  "version": "1.0.0",
-  "private": true,
-  "type": "module",
-  "scripts": {
-    "dev": "node server.js",
-    "start": "NODE_ENV=production node server.js"
-  },
-  "engines": {
-    "node": ">=20"
-  }
-}
+{"name":"agendey-v7","version":"7.0.0","private":true,"type":"module","scripts":{"start":"node server.js","dev":"node server.js"},"engines":{"node":">=20"}}
